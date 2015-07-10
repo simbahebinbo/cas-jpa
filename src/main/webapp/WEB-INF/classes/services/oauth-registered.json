@@ -1,0 +1,9 @@
+{
+  "@class" : "org.jasig.cas.support.oauth.services.OAuthRegisteredService",
+  "id" : 1,
+  "description" : "oauth registered",
+  "serviceId" : "^(https?|imaps?)://.*",
+  "name": "serviceName",
+  "clientId" : "9ad1c51571f9479d8f5df19e5f63f07c",
+  "clientSecret" : "2bf4a68d6d0147feadb9fbeaf582b561"
+}

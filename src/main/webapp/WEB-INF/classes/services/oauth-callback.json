@@ -1,0 +1,7 @@
+{
+  "@class" : "org.jasig.cas.support.oauth.services.OAuthCallbackAuthorizeService",
+  "id" : 0,
+  "description" : "oauth wrapper callback url",
+  "serviceId" : "${server.prefix}/oauth2.0/callbackAuthorize",
+  "name" : "HTTP"
+}
